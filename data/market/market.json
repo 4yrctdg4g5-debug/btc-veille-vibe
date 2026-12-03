@@ -1,6 +1,6 @@
 {
  "meta": {
-  "snapshot_at": "2026-12-03T21:57:42+01:00",
+  "snapshot_at": "2026-12-03T22:07:49+01:00",
   "version": "vibe-market/1.1",
   "collector": "mac-launchd, 10 min",
   "errors": [],
@@ -18,29 +18,21 @@
   }
  },
  "price": {
-  "binance": 52537.3,
-  "hyperliquid": 52537.0,
-  "hl_vs_binance_pct": -0.001,
-  "chg_24h_pct": -11.97,
-  "chg_7d_pct": -13.578,
-  "hi_24h": 59678.7,
+  "binance": 52123.0,
+  "hyperliquid": 52132.0,
+  "hl_vs_binance_pct": 0.017,
+  "chg_24h_pct": -12.25,
+  "chg_7d_pct": -13.88,
+  "hi_24h": 59618.1,
   "lo_24h": 50818.9,
-  "premium_index_pct": -0.043
+  "premium_index_pct": -0.045
  },
  "volume": {
-  "vol_usdt_24h": 49199663471.0,
-  "rvol_hour_current": 679.201,
-  "vol_usdt_heure_en_cours": 3080496880.0,
-  "cvd_24h_btc": -38895.099,
+  "vol_usdt_24h": 49401555975.0,
+  "rvol_hour_current": 258.901,
+  "vol_usdt_heure_en_cours": 223096577.0,
+  "cvd_24h_btc": -39630.612,
   "candles_24h": [
-   {
-    "t": "2026-12-02T22:00:00+01:00",
-    "close": 59139.2,
-    "vol_usdt": 597184307.0,
-    "vol_ratio_btc": 10097.9,
-    "delta_btc": -557.638,
-    "rvol_hour": 31.492
-   },
    {
     "t": "2026-12-02T23:00:00+01:00",
     "close": 59180.5,
@@ -216,18 +208,26 @@
     "vol_ratio_btc": 27575.8,
     "delta_btc": -1557.986,
     "rvol_hour": 235.268
+   },
+   {
+    "t": "2026-12-03T21:00:00+01:00",
+    "close": 52527.4,
+    "vol_usdt": 3141562488.0,
+    "vol_ratio_btc": 59808.1,
+    "delta_btc": -238.454,
+    "rvol_hour": 664.378
    }
   ]
  },
  "derivatives": {
-  "oi_btc": 121071.0,
-  "oi_usd": 6215736083.0,
+  "oi_btc": 118802.2,
+  "oi_usd": 6240787169.0,
   "oi_chg_pct": {
-   "1h": 0.439,
-   "4h": 0.753,
-   "24h": 15.748
+   "1h": -1.874,
+   "4h": 0.205,
+   "24h": 13.677
   },
-  "hyperliquid_oi_btc": 45226.0,
+  "hyperliquid_oi_btc": 45787.0,
   "funding_binance_8h_pct": 0.00052,
   "funding_binance_avg_last32h_pct": 0.00383,
   "funding_hyperliquid_hourly_pct": 0.00125,
@@ -250,155 +250,155 @@
   "retarget_est_date": "2026-12-12T00:49:14+01:00"
  },
  "us": {
-  "as_of": "2026-12-03T21:57:42+01:00",
+  "as_of": "2026-12-03T22:07:49+01:00",
   "source": "yahoo",
   "es_futures": {
    "symbol": "ES=F",
    "name": "E-Mini S&P 500 Dec 26",
-   "price": 7408.75,
+   "price": 7414.25,
    "prev_close": 7414.75,
-   "chg_pct": -0.081,
-   "quote_time": "2026-12-03T21:47:40+01:00",
+   "chg_pct": -0.007,
+   "quote_time": "2026-12-03T21:57:47+01:00",
    "live": true,
    "source": "yahoo"
   },
   "nq_futures": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 27617.75,
+   "price": 27645.75,
    "prev_close": 27415.0,
-   "chg_pct": 0.74,
-   "quote_time": "2026-12-03T21:47:39+01:00",
+   "chg_pct": 0.842,
+   "quote_time": "2026-12-03T21:57:47+01:00",
    "live": true,
    "source": "yahoo"
   },
   "nvda": {
    "symbol": "NVDA",
    "name": "NVIDIA Corporation",
-   "price": 150.46,
+   "price": 150.57,
    "prev_close": 151.72,
-   "chg_pct": -0.834,
-   "quote_time": "2026-12-03T21:57:40+01:00",
+   "chg_pct": -0.758,
+   "quote_time": "2026-12-03T22:00:00+01:00",
    "live": true,
    "source": "yahoo"
   },
   "aapl": {
    "symbol": "AAPL",
    "name": "Apple Inc.",
-   "price": 346.7,
+   "price": 346.85,
    "prev_close": 350.95,
-   "chg_pct": -1.211,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": -1.168,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "googl": {
    "symbol": "GOOGL",
    "name": "Alphabet Inc.",
-   "price": 291.52,
+   "price": 291.71,
    "prev_close": 291.63,
-   "chg_pct": -0.038,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": 0.027,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "mu": {
    "symbol": "MU",
    "name": "Micron Technology, Inc.",
-   "price": 763.34,
+   "price": 761.1,
    "prev_close": 719.51,
-   "chg_pct": 6.091,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": 5.78,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "msft": {
    "symbol": "MSFT",
    "name": "Microsoft Corporation",
-   "price": 467.0,
+   "price": 467.11,
    "prev_close": 476.54,
-   "chg_pct": -2.002,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": -1.979,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "amd": {
    "symbol": "AMD",
    "name": "Advanced Micro Devices, Inc.",
-   "price": 490.23,
+   "price": 490.43,
    "prev_close": 457.75,
-   "chg_pct": 7.096,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": 7.139,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "amzn": {
    "symbol": "AMZN",
    "name": "Amazon.com, Inc.",
-   "price": 258.67,
+   "price": 258.78,
    "prev_close": 262.47,
-   "chg_pct": -1.448,
-   "quote_time": "2026-12-03T21:57:40+01:00",
+   "chg_pct": -1.406,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "tsla": {
    "symbol": "TSLA",
    "name": "Tesla, Inc.",
-   "price": 424.58,
+   "price": 424.76,
    "prev_close": 424.59,
-   "chg_pct": -0.001,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": 0.04,
+   "quote_time": "2026-12-03T22:00:00+01:00",
    "live": true,
    "source": "yahoo"
   },
   "intc": {
    "symbol": "INTC",
    "name": "Intel Corporation",
-   "price": 62.92,
+   "price": 63.06,
    "prev_close": 60.5,
-   "chg_pct": 4.008,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": 4.231,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "avgo": {
    "symbol": "AVGO",
    "name": "Broadcom Inc.",
-   "price": 343.34,
+   "price": 344.08,
    "prev_close": 340.36,
-   "chg_pct": 0.876,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": 1.093,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "meta": {
    "symbol": "META",
    "name": "Meta Platforms, Inc.",
-   "price": 627.36,
+   "price": 627.51,
    "prev_close": 646.3,
-   "chg_pct": -2.931,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": -2.907,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "mstr": {
    "symbol": "MSTR",
    "name": "Strategy Inc",
-   "price": 71.16,
+   "price": 70.96,
    "prev_close": 83.97,
-   "chg_pct": -15.255,
-   "quote_time": "2026-12-03T21:57:41+01:00",
+   "chg_pct": -15.494,
+   "quote_time": "2026-12-03T22:00:01+01:00",
    "live": true,
    "source": "yahoo"
   },
   "smh": {
    "symbol": "SMH",
    "name": "VanEck Semiconductor ETF",
-   "price": 468.86,
+   "price": 469.17,
    "prev_close": 455.42,
-   "chg_pct": 2.951,
-   "quote_time": "2026-12-03T21:57:42+01:00",
+   "chg_pct": 3.019,
+   "quote_time": "2026-12-03T22:00:00+01:00",
    "live": true,
    "source": "yahoo"
   },
