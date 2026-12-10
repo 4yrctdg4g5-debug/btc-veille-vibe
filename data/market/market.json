@@ -1,6 +1,6 @@
 {
  "meta": {
-  "snapshot_at": "2026-12-10T22:02:33+01:00",
+  "snapshot_at": "2026-12-10T22:12:42+01:00",
   "version": "vibe-market/1.1",
   "collector": "mac-launchd, 10 min",
   "errors": [],
@@ -18,19 +18,19 @@
   }
  },
  "price": {
-  "binance": 47379.4,
-  "hyperliquid": 47383.0,
-  "hl_vs_binance_pct": 0.008,
-  "chg_24h_pct": -5.53,
-  "chg_7d_pct": -11.764,
+  "binance": 47359.7,
+  "hyperliquid": 47365.0,
+  "hl_vs_binance_pct": 0.011,
+  "chg_24h_pct": -5.65,
+  "chg_7d_pct": -11.801,
   "hi_24h": 50627.6,
   "lo_24h": 47163.0,
-  "premium_index_pct": -0.009
+  "premium_index_pct": -0.054
  },
  "volume": {
-  "vol_usdt_24h": 14699024056.0,
-  "rvol_hour_current": -42.166,
-  "vol_usdt_heure_en_cours": 33207241.0,
+  "vol_usdt_24h": 14619613946.0,
+  "rvol_hour_current": -34.677,
+  "vol_usdt_heure_en_cours": 79403851.0,
   "cvd_24h_btc": 1712.343,
   "candles_24h": [
    {
@@ -227,7 +227,7 @@
    "4h": 0.928,
    "24h": 0.907
   },
-  "hyperliquid_oi_btc": 42938.0,
+  "hyperliquid_oi_btc": 42963.0,
   "funding_binance_8h_pct": -0.0001,
   "funding_binance_avg_last32h_pct": 0.00034,
   "funding_hyperliquid_hourly_pct": 0.00125,
@@ -239,7 +239,7 @@
  "sentiment": {
   "fear_greed": 5,
   "fear_greed_veille": 5,
-  "dominance_btc_pct": 54.271
+  "dominance_btc_pct": 54.236
  },
  "mining": {
   "difficulty": 145088938867954,
@@ -250,25 +250,25 @@
   "retarget_est_date": "2026-12-12T05:30:48+01:00"
  },
  "us": {
-  "as_of": "2026-12-10T22:02:33+01:00",
+  "as_of": "2026-12-10T22:12:42+01:00",
   "source": "yahoo",
   "es_futures": {
    "symbol": "ES=F",
    "name": "E-Mini S&P 500 Dec 26",
-   "price": 7066.0,
+   "price": 7049.5,
    "prev_close": 7264.25,
-   "chg_pct": -2.729,
-   "quote_time": "2026-12-10T21:52:31+01:00",
+   "chg_pct": -2.956,
+   "quote_time": "2026-12-10T22:02:39+01:00",
    "live": true,
    "source": "yahoo"
   },
   "nq_futures": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 26092.0,
+   "price": 25991.5,
    "prev_close": 26884.25,
-   "chg_pct": -2.947,
-   "quote_time": "2026-12-10T21:52:31+01:00",
+   "chg_pct": -3.321,
+   "quote_time": "2026-12-10T22:02:33+01:00",
    "live": true,
    "source": "yahoo"
   },
