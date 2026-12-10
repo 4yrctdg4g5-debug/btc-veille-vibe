@@ -1,6 +1,6 @@
 {
  "meta": {
-  "snapshot_at": "2026-12-10T13:15:40+01:00",
+  "snapshot_at": "2026-12-10T13:25:51+01:00",
   "version": "vibe-market/1.1",
   "collector": "mac-launchd, 10 min",
   "errors": [],
@@ -18,19 +18,19 @@
   }
  },
  "price": {
-  "binance": 48205.8,
-  "hyperliquid": 48212.0,
-  "hl_vs_binance_pct": 0.013,
-  "chg_24h_pct": -0.89,
-  "chg_7d_pct": -8.104,
+  "binance": 48245.8,
+  "hyperliquid": 48250.0,
+  "hl_vs_binance_pct": 0.009,
+  "chg_24h_pct": -0.98,
+  "chg_7d_pct": -8.028,
   "hi_24h": 51104.4,
   "lo_24h": 47481.2,
-  "premium_index_pct": -0.057
+  "premium_index_pct": -0.044
  },
  "volume": {
-  "vol_usdt_24h": 20854121988.0,
-  "rvol_hour_current": -75.743,
-  "vol_usdt_heure_en_cours": 71637442.0,
+  "vol_usdt_24h": 20856005162.0,
+  "rvol_hour_current": -71.65,
+  "vol_usdt_heure_en_cours": 138032627.0,
   "cvd_24h_btc": 11079.34,
   "candles_24h": [
    {
@@ -227,10 +227,10 @@
    "4h": 0.089,
    "24h": -0.428
   },
-  "hyperliquid_oi_btc": 42790.0,
+  "hyperliquid_oi_btc": 42788.0,
   "funding_binance_8h_pct": 0.00309,
   "funding_binance_avg_last32h_pct": 0.00145,
-  "funding_hyperliquid_hourly_pct": 0.00022,
+  "funding_hyperliquid_hourly_pct": 0.00046,
   "ls_top_positions": 1.5233,
   "ls_top_accounts": 1.6357,
   "ls_global_accounts": 1.4746,
@@ -250,25 +250,25 @@
   "retarget_est_date": "2026-12-12T06:05:06+01:00"
  },
  "us": {
-  "as_of": "2026-12-10T13:15:40+01:00",
+  "as_of": "2026-12-10T13:25:51+01:00",
   "source": "yahoo",
   "es_futures": {
    "symbol": "ES=F",
    "name": "E-Mini S&P 500 Dec 26",
-   "price": 7213.75,
+   "price": 7217.0,
    "prev_close": 7264.25,
-   "chg_pct": -0.695,
-   "quote_time": "2026-12-10T13:05:37+01:00",
+   "chg_pct": -0.65,
+   "quote_time": "2026-12-10T13:15:47+01:00",
    "live": true,
    "source": "yahoo"
   },
   "nq_futures": {
    "symbol": "NQ=F",
    "name": "Nasdaq 100 Dec 26",
-   "price": 26604.0,
+   "price": 26619.25,
    "prev_close": 26884.25,
-   "chg_pct": -1.042,
-   "quote_time": "2026-12-10T13:05:36+01:00",
+   "chg_pct": -0.986,
+   "quote_time": "2026-12-10T13:15:49+01:00",
    "live": true,
    "source": "yahoo"
   },
@@ -281,7 +281,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "aapl": {
    "symbol": "AAPL",
@@ -292,7 +292,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "googl": {
    "symbol": "GOOGL",
@@ -303,7 +303,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "mu": {
    "symbol": "MU",
@@ -314,7 +314,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "msft": {
    "symbol": "MSFT",
@@ -325,7 +325,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "amd": {
    "symbol": "AMD",
@@ -336,7 +336,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "amzn": {
    "symbol": "AMZN",
@@ -347,7 +347,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "tsla": {
    "symbol": "TSLA",
@@ -358,7 +358,7 @@
    "quote_time": "2026-12-09T22:00:00+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "intc": {
    "symbol": "INTC",
@@ -369,7 +369,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "avgo": {
    "symbol": "AVGO",
@@ -380,7 +380,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "meta": {
    "symbol": "META",
@@ -391,7 +391,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "mstr": {
    "symbol": "MSTR",
@@ -402,7 +402,7 @@
    "quote_time": "2026-12-09T22:00:01+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "smh": {
    "symbol": "SMH",
@@ -413,7 +413,7 @@
    "quote_time": "2026-12-09T22:00:00+01:00",
    "live": false,
    "source": "yahoo",
-   "stale_reason": "cotation vieille de 916 min (> 20 min) : marché fermé ou hors séance"
+   "stale_reason": "cotation vieille de 926 min (> 20 min) : marché fermé ou hors séance"
   },
   "unavailable": []
  }
